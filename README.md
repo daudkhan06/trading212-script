@@ -167,8 +167,9 @@ For additional security, generate Trading 212 credentials with only the permissi
 
 ## Disclaimer
 
-This project is intended for personal portfolio monitoring and educational purposes. It does not provide financial advice or execute trades.
+This project is intended for personal portfolio monitoring and educational purposes. It does not provide financial advice or execute trades. 
 
+This project is actively being worked on. 
 ## License
 
 No license has been specified yet.
